@@ -1,0 +1,12 @@
+{
+  "Id": "StrictStamper",
+  "DisplayName": "Strict Stamper",
+  "Author": "Dakror",
+  "Version": "1.0.0",
+  "ManagerVersion": "0.32.4",
+  "GameVersion": "1.0.0",
+  "Requirements": [],
+  "LoadAfter": [],
+  "AssemblyName": "StrictStamper.dll",
+  "EntryMethod": "StrictStamper.Main.Load"
+}
