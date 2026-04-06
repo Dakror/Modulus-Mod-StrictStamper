@@ -9,7 +9,7 @@ Uses Unity Mod Manager
 
 In order to install the mod, add this to the file "UnityModManagerConfigLocal.xml" in the Unity Mod Manager installation directory with the following contents (adding the game to the manager):
 
-﻿```xml
+﻿`
 <GameInfo Name="Modulus">
     <Folder>Modulus</Folder>
     <ModsDirectory>Mods</ModsDirectory>
@@ -18,4 +18,4 @@ In order to install the mod, add this to the file "UnityModManagerConfigLocal.xm
     <EntryPoint>[UnityEngine.UIModule.dll]UnityEngine.Canvas.cctor:Before</EntryPoint>
     <StartingPoint>[Assembly-CSharp.dll]Presentation.UI.StartScreen.Start:After</StartingPoint>
 </GameInfo>
-```
+`
